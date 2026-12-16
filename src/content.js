@@ -3,14 +3,14 @@
 export const profile = {
   name: 'Ajit Singh',
   title: 'Full-Stack Software Engineer',
-  location: '', // e.g. 'Windsor, ON'
+  location: 'Toronto / Windsor, ON',
   photo: '/profile.jpg',
   summary:
     'I build scalable backend services, REST APIs and responsive web apps with Node.js, Python, C# and Angular. Previously a software engineer at Iris Software and Coforge, delivering microservices and CI/CD on Azure for enterprise clients. Master of Applied Computing from the University of Windsor.',
   links: {
     github: 'https://github.com/AjitSingh-Gi1',
     linkedin: 'https://www.linkedin.com/in/ajit-singh-479726214/',
-    email: '', // e.g. 'you@example.com' (shown publicly)
+    email: 'ajits.mail61@gmail.com',
     resume: '', // e.g. '/resume.pdf' after adding the file to public/
   },
 }
