@@ -60,7 +60,7 @@ export const education = [
 ]
 
 export const skills = {
-  Languages: ['Java', 'C', 'C++', 'C#', 'Python', 'R', 'JavaScript', 'TypeScript', 'SQL', 'PHP', 'Shell scripting'],
+  'Programming Languages': ['Java', 'C', 'C++', 'C#', 'Python', 'R', 'JavaScript', 'TypeScript', 'SQL', 'PHP', 'Shell scripting'],
   Frameworks: ['Spring Boot', 'Hibernate', 'Django', 'Flask', 'Angular', 'RxJS', 'NgRx', 'React', 'React Native', 'Vue.js', 'Node.js', 'Express'],
   Databases: ['MySQL', 'SQL Server', 'PostgreSQL', 'Amazon RDS', 'MongoDB', 'Firebase', 'Redis'],
   'DevOps & Cloud': ['AWS', 'Google Cloud', 'Azure', 'Docker', 'Kubernetes', 'Jenkins', 'GitHub Actions', 'GitLab CI', 'SonarQube'],
@@ -93,3 +93,5 @@ export const projects = [
     code: gh('Fit_Finder_App'),
   },
 ]
+
+export const languages = ['English', 'French', 'Punjabi']

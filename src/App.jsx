@@ -1,4 +1,4 @@
-import { profile, experience, education, skills, projects } from './content.js'
+import { profile, experience, education, skills, projects, languages } from './content.js'
 
 // Accent colors cycled across project cards and skill groups
 const PALETTE = ['#0d9488', '#6366f1', '#e11d48', '#d97706', '#0284c7', '#9333ea', '#16a34a']
@@ -13,7 +13,7 @@ function Section({ id, title, children }) {
 }
 
 function Nav() {
-  const sections = ['experience', 'projects', 'skills', 'education']
+  const sections = ['experience', 'projects', 'skills', 'education', 'languages']
   return (
     <nav className="topnav">
       <a href="#top" className="brand">{profile.name.split(" ").map((w) => w[0]).join("")}</a>
@@ -147,6 +147,18 @@ function Education() {
   )
 }
 
+function Languages() {
+  return (
+    <Section id="languages" title="Languages">
+      <ul className="tags">
+        {languages.map((l) => (
+          <li key={l}>{l}</li>
+        ))}
+      </ul>
+    </Section>
+  )
+}
+
 export default function App() {
   return (
     <>
@@ -157,6 +169,7 @@ export default function App() {
         <Projects />
         <Skills />
         <Education />
+        <Languages />
         <footer className="footer muted">
           © {new Date().getFullYear()} {profile.name}
         </footer>
