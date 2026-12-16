@@ -94,4 +94,4 @@ export const projects = [
   },
 ]
 
-export const languages = ['English', 'French', 'Punjabi']
+export const languages = ['English', 'French', 'Punjabi', 'Hindi']
