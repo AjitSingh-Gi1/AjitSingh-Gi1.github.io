@@ -4,7 +4,7 @@ export const profile = {
   name: 'Ajit Singh',
   title: 'Full-Stack Software Engineer',
   location: '', // e.g. 'Windsor, ON'
-  photo: '', // e.g. '/profile.jpg' after adding the file to public/
+  photo: '/profile.jpg',
   summary:
     'I build scalable backend services, REST APIs and responsive web apps with Node.js, Python, C# and Angular. Previously a software engineer at Iris Software and Coforge, delivering microservices and CI/CD on Azure for enterprise clients. Master of Applied Computing from the University of Windsor.',
   links: {
