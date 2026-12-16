@@ -52,6 +52,11 @@ export const education = [
     school: 'University of Windsor',
     period: 'May 2024 – Oct 2025',
   },
+  {
+    degree: 'B.Tech in Computer Science',
+    school: 'Guru Tegh Bahadur Institute of Technology',
+    period: '2017 – 2021',
+  },
 ]
 
 export const skills = {
